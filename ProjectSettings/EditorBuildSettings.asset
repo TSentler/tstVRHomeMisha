@@ -9,6 +9,7 @@ EditorBuildSettings:
     path: Assets/Scenes/VRGame.unity
     guid: a469fd716ae3b0d42a35c0ad2a445e8f
   m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 028f2fc1e3e74ef4fb8fa0760554608a, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 579501782ac653f4e9772b0ee963dfbe, type: 2}

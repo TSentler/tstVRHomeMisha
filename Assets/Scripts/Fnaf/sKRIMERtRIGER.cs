@@ -5,8 +5,11 @@ public class sKRIMERtRIGER : MonoBehaviour
     public Skrimer skrimer;
     private void OnTriggerEnter(Collider other)
     {
-        skrimer.Skream();
+        if (!other.CompareTag("Player"))
+            return;
 
+        skrimer.Skream();
+        gameObject.SetActive(false);
     }
 
 }
