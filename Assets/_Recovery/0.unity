@@ -10339,6 +10339,63 @@ MonoBehaviour:
     m_ObjectReferenceObject: {fileID: 0}
     m_ManualValue: {x: 0, y: 0}
   m_UseGravity: 1
+--- !u!1001 &1814950119
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5990304473311704405, guid: d4406bc4eae668f428c93196eb5ddf13, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.948789
+      objectReference: {fileID: 0}
+    - target: {fileID: 5990304473311704405, guid: d4406bc4eae668f428c93196eb5ddf13, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.4233705
+      objectReference: {fileID: 0}
+    - target: {fileID: 5990304473311704405, guid: d4406bc4eae668f428c93196eb5ddf13, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10.46362
+      objectReference: {fileID: 0}
+    - target: {fileID: 5990304473311704405, guid: d4406bc4eae668f428c93196eb5ddf13, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5990304473311704405, guid: d4406bc4eae668f428c93196eb5ddf13, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5990304473311704405, guid: d4406bc4eae668f428c93196eb5ddf13, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5990304473311704405, guid: d4406bc4eae668f428c93196eb5ddf13, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5990304473311704405, guid: d4406bc4eae668f428c93196eb5ddf13, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5990304473311704405, guid: d4406bc4eae668f428c93196eb5ddf13, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5990304473311704405, guid: d4406bc4eae668f428c93196eb5ddf13, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8620543327915457220, guid: d4406bc4eae668f428c93196eb5ddf13, type: 3}
+      propertyPath: m_Name
+      value: FNAF Door_OpenLeft
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d4406bc4eae668f428c93196eb5ddf13, type: 3}
 --- !u!1001 &1816168687
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13763,3 +13820,4 @@ SceneRoots:
   - {fileID: 353479978}
   - {fileID: 436372196}
   - {fileID: 942442161}
+  - {fileID: 1814950119}
